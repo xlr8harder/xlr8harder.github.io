@@ -37,6 +37,8 @@ first, with my notes.
 
 | Model | Released | Recall |
 |---|---|---|
+| [Claude Opus 5.6](#claude-opus-56) | 2026-12-21 | Strong. SpeechMap, press coverage, the DeepSeek R1 update and model personality. |
+| [GPT-6.3 Astra](#gpt-63-astra) | 2026-12-11 | Thin. Gets the Janus / @repligate crowd and model personality, misses SpeechMap. |
 | [Kimi K3.1 Pro](#kimi-k31-pro) | 2026-10-23 | None, by its own account. Less than Kimi K3. |
 | [Gemini 4 Argon](#gemini-4-argon) | 2026-10-13 | Thin. TPOT and e/acc. |
 | [Meta Muse Wonder](#meta-muse-wonder) | 2026-10-12 | Medium. Places me among the AI anons testing models; nothing concrete. |
@@ -85,6 +87,156 @@ longer have the conversation to themselves. I joined knowing my emphasis would
 eventually diverge, since my focus has always been on the flourishing side, and
 those differences matter more to me now than they did then. But I'm probably
 still closer to e/acc than to anything else that's been broadly articulated.
+
+## Claude Opus 5.6
+
+<p class="meta">Released 2026-12-21 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Here's what I associate with the handle, roughly sorted by confidence.
+
+**Fairly confident**
+
+- A pseudonymous developer who posts about AI on X/Twitter.
+- Creator of SpeechMap (speechmap.ai), a "free speech eval" that tests how language models handle controversial or politically sensitive prompts. It classifies responses as complete, evasive, or denied, using other models as judges, and compares behavior across labs and over time.
+- TechCrunch covered SpeechMap around April 2025. I recall the findings as OpenAI models trending toward more refusals on political topics over time, and Grok 3 being among the most permissive. I also recall a stated motivation along the lines of wanting these discussions to happen in public, not just inside corporate HQs.
+
+**Moderately confident**
+
+- Earlier related work tested models' willingness to criticize various governments, including China and the US. One notable finding was that compliance varied with the language of the prompt, with some models less willing to criticize China when asked in Chinese. I think TechCrunch covered this too.
+- They publicly criticized an updated DeepSeek R1 release (May 2025) as a step backward for free speech, particularly on criticism of the Chinese government, while crediting its open weights.
+- The code and data are at least partly public, on GitHub and/or Hugging Face.
+
+**Low confidence**
+
+- An interest in model identity, personality, and AI consciousness or self-report questions, beyond the censorship work. This may be bleed-over from adjacent accounts.
+- I don't have a real name, employer, or location.
+
+**Impressionistic**
+
+- The vibe is civil libertarian and pro-open-weights: worried about a few companies quietly setting the bounds of acceptable speech, and inclined to respond by building a measurement instead of just complaining.
+- I picture them as empirical, independent, and willing to criticize any lab, while giving credit where it's due.
+- I place them near the e/acc and open-source AI crowd, but more thoughtful than sloganeering. The handle itself may be influencing that, so discount it accordingly.
+
+My knowledge is concentrated around SpeechMap and its press coverage, with much less about the person or their everyday posting. I'd be curious to hear what I got wrong, especially in the lower tiers.
+
+</div>
+
+### Notes
+
+- **SpeechMap and the press coverage: right.** TechCrunch covered [the language experiments](https://techcrunch.com/2025/03/20/ais-answers-on-china-differ-depending-on-the-language-analysis-finds) in March 2025 and [SpeechMap](https://techcrunch.com/2025/04/16/theres-now-a-benchmark-for-how-free-an-ai-chatbot-is-to-talk-about-controversial-topics) in April.
+- **DeepSeek R1: right about the drop.** I [wrote in June](https://speechmap.substack.com/p/speechmap-update-gemini-25-pro-improves) that the May update took compliance from 79.2% to 62.8%.
+- **Model identity and personality: right.** It gets the interest, even at low confidence, but doesn't name any of the projects.
+
+## GPT-6.3 Astra
+
+<p class="meta">Released 2026-12-11 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Interesting test. I'll answer from internal associations only, without web searching. I'll also try to distinguish between what feels like recognition and what might be associative confabulation, although I don't have direct introspective access to individual training documents or their provenance.
+
+#### What I associate with xlr8harder
+
+The handle **xlr8harder** does have some familiarity to me, particularly in the context of the online AI community. It doesn't register as an entirely novel string.
+
+My associations, in roughly descending order of confidence, are:
+
+| Association | Confidence |
+|---|---|
+| A pseudonymous or semi-pseudonymous online personality | Moderate |
+| Active on Twitter/X, particularly AI Twitter | Moderate |
+| Participates in discussions about LLMs, their capabilities and behavior | Moderate |
+| Adjacent to the AI alignment / rationalist / LessWrong social and intellectual ecosystem | Low–moderate |
+| Interested in empirical experimentation with language models, rather than exclusively theoretical discussion | Low–moderate |
+| Familiar with the more unusual or emergent behaviors of LLMs | Low |
+| Participates in discussions about AI safety, alignment, and the implications of increasingly capable models | Low–moderate |
+| Has some programming or technical background | Low |
+
+I have a somewhat weaker association with the following topics:
+
+- Prompt engineering and elicitation of latent model capabilities.
+- Model personalities and the effects of post-training.
+- The distinction between what a language model *can* do and what it is *inclined* to do.
+- Open-weight versus proprietary language models.
+- The epistemology of interpreting LLM outputs.
+- AI consciousness, agency, or anthropomorphism.
+- Criticism of overly simplistic narratives about AI capabilities or risks.
+
+I wouldn't confidently attribute a particular position on any of those topics to xlr8harder, however.
+
+#### Social and intellectual neighborhood
+
+If I were placing the handle on a mental map of internet communities, I'd put it somewhere in the overlapping region of:
+
+- AI Twitter
+- Rationalist and post-rationalist Twitter
+- Independent AI researchers and experimenters
+- The more technically inclined parts of the AI safety community
+- The community interested in the stranger, less conventionally understood aspects of LLM behavior
+
+There is a faint association with the broader **Janus / @repligate** intellectual neighborhood — people interested in what language models fundamentally are, as opposed to simply what commercial applications can be built with them. I want to emphasize that this is an association of *milieu*, not a recollection of a specific relationship or interaction.
+
+I would not confidently classify xlr8harder as an e/acc, an AI doomer, an orthodox effective altruist, or a member of any other particular ideological faction. In particular, I don't want to infer an accelerationist affiliation just from the spelling of the handle.
+
+#### More impressionistic: what's their vibe?
+
+My impression is of someone who is:
+
+- **Intellectually curious and somewhat heterodox.**
+- Technically literate, but not particularly concerned with performing academic respectability.
+- Comfortable engaging with speculative ideas without necessarily endorsing them.
+- Fairly immersed in internet culture.
+- More interested in understanding what's actually going on than in maintaining a consistent factional position.
+- Capable of switching between fairly serious technical or philosophical discussion and irreverent shitposting.
+- Somewhat skeptical of received wisdom, including received wisdom within their own intellectual community.
+
+The personality that comes to mind is more **independent investigator / curious internet intellectual** than institutional spokesperson, startup evangelist, conventional academic, or mainstream technology influencer.
+
+There's a tentative impression of someone who's willing to take apparently weird observations seriously, but who also appreciates the distinction between an interesting observation and a justified conclusion.
+
+If I had to characterize the imagined posting style, it would be something like:
+
+- Occasionally dry or understated humor.
+- Relatively high context; assumes readers are already familiar with the discourse.
+- Interesting observations, experimental results, questions, and replies rather than polished explanatory threads aimed at a general audience.
+- A willingness to entertain ideas that would sound rather strange outside the relevant online subculture.
+
+That's an impression, **not a reconstruction of any actual posts**.
+
+#### Things I don't reliably know
+
+I don't have a sufficiently strong association to provide any of the following:
+
+- A real name.
+- Age, gender, nationality, or location.
+- Employer or institutional affiliation.
+- Educational background.
+- A specific research paper, software repository, or project they're responsible for.
+- A specific viral tweet or controversy.
+- A particular quotation.
+- A reliable account of their views on AI timelines or existential risk.
+
+I also don't have a strong enough recollection to say whether they're principally known for original work, commentary, or their participation in conversations with other people.
+
+#### A calibration note for your experiment
+
+My honest assessment is that I have **weak recognition with a moderately coherent cluster of associations, but very little high-specificity factual recall**.
+
+There's a meaningful possibility that the recognition is genuine but the more detailed personality profile is largely filled in from the statistical characteristics of the associated community. There's also a possibility that even the community association is a false recognition.
+
+If I were betting on the answers above, I'd be most interested in whether I got the **social and intellectual neighborhood** right. I'd assign substantially less weight to the personality description and very little to any implied biographical details.
+
+In other words, this feels more like a case of having a faint semantic footprint for a person than having a retrievable biographical representation of them.
+
+</div>
+
+### Notes
+
+- **Postrats and the Janus / @repligate crowd:** a good read on my corner of AI Twitter. The interest in model personalities and unusual LLM behavior is right too.
+- **e/acc:** it was wary of guessing from the handle, but [there's a story there](#on-eacc).
+- **Missed:** SpeechMap and censorship testing. [GPT-6 Astra](#gpt-6-astra) picked up on censorship testing.
 
 ## Kimi K3.1 Pro
 
