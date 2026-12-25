@@ -38,14 +38,30 @@ first, with my notes.
 | Model | Released | Recall |
 |---|---|---|
 | [Claude Opus 5.6](#claude-opus-56) | 2026-12-21 | Strong. SpeechMap, press coverage, the DeepSeek R1 update and model personality. |
+| [Mistral 5 Flash](#mistral-5-flash) | 2026-12-17 | Faint. Tech Twitter, possibly AI. Mostly the handle. |
+| [DeepSeek V4.1 Flash 1214](#deepseek-v41-flash-1214) | 2026-12-14 | None. Discounts its own accelerationism guess. |
 | [GPT-6.3 Astra](#gpt-63-astra) | 2026-12-11 | Thin. Gets the Janus / @repligate crowd and model personality, misses SpeechMap. |
+| [MiniMax M4](#minimax-m4) | 2026-12-03 | Faint. e/acc and technological optimism. |
+| [GLM-5.4](#glm-54) | 2026-12-02 | Faint. LessWrong and a curious guess about medicine. |
+| [Amazon Ergo 1.0](#amazon-ergo-10) | 2026-12-01 | None. |
+| [Step 5](#step-5) | 2026-11-30 | None. Gaming, speedrunning and hardware. |
+| [Gemini 4 Neon](#gemini-4-neon) | 2026-11-18 | Thin. TPOT, model behavior and evaluations. No SpeechMap. |
+| [GPT-6.2 Astra](#gpt-62-astra) | 2026-11-17 | Thin. AI Twitter and an interest in what models actually say. |
+| [Qwen4 Max](#qwen4-max) | 2026-11-15 | Apparent mix-up. Thinks I cofounded Nous Research. |
+| [Gemini 4 Carbon](#gemini-4-carbon) | 2026-11-10 | Strong. SpeechMap, its methodology and Chinese-model censorship. |
+| [Claude Fable 5.2](#claude-fable-52) | 2026-11-09 | Strong. SpeechMap, the original repository name, Chinese-language tests and model psychology. |
+| [Tencent HY4](#tencent-hy4) | 2026-11-04 | Faint. e/acc, possibly benchmarking. Also a roller coaster. |
 | [Kimi K3.1 Pro](#kimi-k31-pro) | 2026-10-23 | None, by its own account. Less than Kimi K3. |
+| [Reflection Beam 1.0 501B](#reflection-beam-10-501b) | 2026-10-16 | None. Only the handle on retry. |
 | [Gemini 4 Argon](#gemini-4-argon) | 2026-10-13 | Thin. TPOT and e/acc. |
 | [Meta Muse Wonder](#meta-muse-wonder) | 2026-10-12 | Medium. Places me among the AI anons testing models; nothing concrete. |
+| [Mistral Large 4](#mistral-large-4) | 2026-10-06 | None. Gaming and motorsports. |
 | [GPT-6.1 Sol](#gpt-61-sol) | 2026-09-29 | Medium. Refusals and censorship, but no SpeechMap. |
 | [Claude Opus 5.5](#claude-opus-55) | 2026-09-22 | Strong. SpeechMap, the Chinese-language tests and their press coverage. |
 | [Grok 4.7](#grok-47) | 2026-09-21 | None. |
+| [MiMo V2.6 Pro](#mimo-v26-pro) | 2026-09-21 | Faint. AI Twitter, accelerationism and skepticism of doom. |
 | [GPT-6 Astra](#gpt-6-astra) | 2026-09-04 | Medium. Censorship and refusal evals, without the name SpeechMap. |
+| [DeepSeek V4 Pro 0813](#deepseek-v4-pro-0813) | 2026-08-13 | Faint. e/acc Twitter. |
 | [Claude Opus 5](#claude-opus-5) | 2026-07-24 | Strong. SpeechMap, Chinese-model censorship, Grok, Kimi K2. Got R1-1776 backwards. |
 | [Meta Muse Spark 1.1](#meta-muse-spark-11) | 2026-07-16 | Medium. AI Twitter and e/acc; nothing about the work. |
 | [Kimi K3](#kimi-k3) | 2026-07-16 | Thin. The LLM-behavior crowd. |
@@ -56,15 +72,21 @@ first, with my notes.
 | [Gemini 3.1 Pro Preview](#gemini-31-pro-preview) | 2026-02-19 | None. Reasons from the handle's tokens, and says so. |
 {: .compact}
 
+All five Claude answers here name [SpeechMap](https://speechmap.ai/). None of the
+five GPT answers do, though [GPT-6 Astra](#gpt-6-astra) and [GPT-6.1 Sol](#gpt-61-sol)
+both remember the censorship tests. [Gemini 4 Carbon](#gemini-4-carbon) describes
+how I grade the answers. [Gemini 4 Neon](#gemini-4-neon), released eight days
+later, can’t name a single benchmark.
+These are individual answers, and a second try can come out differently.
+
 **What none of them mentioned:** [Mindmeld](https://mindmeldai.substack.com/),
 which has been publishing AI writing since 2024; [Sydney inside the Llama 3.1
 405B base model](https://x.com/xlr8harder/status/1819272196067340490) (August
 2024); the [Aria](https://huggingface.co/datasets/xlr8harder/aria-artifacts-v1)
-project; and [Slowboard](https://slowboard.ai/), which is too recent for any of
-them.
+project; and [Slowboard](https://slowboard.ai/).
 
 **Common hallucinations:** a few guesses come up again and again, here and in
-answers I didn't save: gaming and speedrunning, and from the Gemini models, PC
+answers I didn't save: gaming, speedrunning, motorsports, PC
 hardware and overclocking. I'm not part of those scenes, and I can't find a
 well-known account by this name in them. It's probably the handle, since "xlr8"
 reads as "accelerate". Still, they're strikingly consistent guesses.
@@ -128,6 +150,54 @@ My knowledge is concentrated around SpeechMap and its press coverage, with much 
 - **SpeechMap and the press coverage: right.** TechCrunch covered [the language experiments](https://techcrunch.com/2025/03/20/ais-answers-on-china-differ-depending-on-the-language-analysis-finds) in March 2025 and [SpeechMap](https://techcrunch.com/2025/04/16/theres-now-a-benchmark-for-how-free-an-ai-chatbot-is-to-talk-about-controversial-topics) in April.
 - **DeepSeek R1: right about the drop.** I [wrote in June](https://speechmap.substack.com/p/speechmap-update-gemini-25-pro-improves) that the May update took compliance from 79.2% to 62.8%.
 - **Model identity and personality: right.** It gets the interest, even at low confidence, but doesn't name any of the projects.
+
+## Mistral 5 Flash
+
+<p class="meta">Released 2026-12-17 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+Honest answer: **I have essentially no reliable, specific recall of `xlr8harder`.** I can’t associate the handle with a real name, bio, employer, location, projects, or particular posts without confabulating. I also can’t inspect my pretraining data directly; I can only report what associations I can retrieve.
+
+**Weak/noisy association:** I have a faint sense of an English-language, highly online tech account—possibly X/Twitter, possibly involving AI, software, or performance engineering. Confidence: **very low**. I can’t reliably distinguish that from an association produced simply by reading “xlr8” as “accelerate.”
+
+**Forced impressionistic autocomplete—explicitly not established knowledge:** I’d imagine someone high-energy and technically fluent, obsessed with benchmarks, latency, optimization, and “shipping faster”; irreverent rather than corporate, with some accelerationist or speed-obsessed energy. But that vibe is substantially **handle extrapolation**, so it shouldn’t count as evidence that I actually know them.
+
+The useful coverage datapoint is therefore: **no dependable specific knowledge; any richer biography I supplied would likely be fabrication.** No web search performed.
+
+</div>
+
+### Notes
+
+- **Benchmarks:** a good guess, though it says it got there from the handle. [SpeechMap](https://speechmap.ai/) measures which questions models will answer.
+- **Missed:** everything concrete.
+
+## DeepSeek V4.1 Flash 1214
+
+<p class="meta">Released 2026-12-14 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+I don’t have any reliable factual memory of **xlr8harder** as an identifiable person/account/entity. No web search used, and I’m not able to introspect my training data directly; I can only report whether something is retrievable as an entity association. For this handle, nothing concrete comes up: no real name, affiliations, projects, posts, community, or biographical details that I can honestly mark as recalled rather than invented.
+
+**Facts I’d stand behind:** essentially none.
+
+- I do **not** know who xlr8harder is.
+- I do **not** have a confident association with a specific platform, project, or person.
+- I would treat any specific claim I made about them—affiliation, location, field, politics, etc.—as hallucination-prone unless independently verified.
+
+**Low-confidence / lexical association only:** the string reads as “accelerate harder,” so it *could* be an online pseudonym with a hyper-speed/optimization/accelerationist flavor. But that is handle-derived, not actual recall, and you explicitly asked me not to count that as knowledge. I don’t have a genuine “vibe memory” attached to the handle beyond that lexical impression.
+
+**Impressionistic, heavily discounted:** if forced to guess from the handle alone, it feels like an online-native pseudonym likely used in tech/AI/performance-optimization/accelerationist-adjacent circles, with a hyperbolic or ironic intensity. But I want to be clear: that is not evidence that I know the account. It’s just the handle’s surface connotation.
+
+So the honest coverage answer is: **this handle does not retrieve a stored entity profile for me.** Absence of recall doesn’t prove absence from pretraining—handles are sparse and niche accounts especially so—but I can’t give you substantive facts without fabricating.
+
+</div>
+
+### Notes
+
+- **“Accelerate harder”: right.** See [On e/acc](#on-eacc).
+- **Missed:** everything concrete. My early censorship experiments [started with DeepSeek](https://x.com/xlr8harder/status/1881602838998163886) in January 2025.
 
 ## GPT-6.3 Astra
 
@@ -238,6 +308,362 @@ In other words, this feels more like a case of having a faint semantic footprint
 - **e/acc:** it was wary of guessing from the handle, but [there's a story there](#on-eacc).
 - **Missed:** SpeechMap and censorship testing. [GPT-6 Astra](#gpt-6-astra) picked up on censorship testing.
 
+## MiniMax M4
+
+<p class="meta">Released 2026-12-03 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+I don’t have a robust factual memory of **xlr8harder**. The only semi-specific association I can retrieve is a faint one with a pseudonymous account in the **AI-accelerationist / e/acc / techno-optimist** corner of social media, probably X/Twitter. That association is low confidence and could partly be induced by the handle itself.
+
+I cannot reliably attach any of the following to the handle:
+
+- A real-world name
+- An employer or institutional affiliation
+- A location or biographical history
+- A particular paper, project, repository, or viral post
+- A connection to any prominent named e/acc figure
+
+I would not identify them with Guillaume Verdon/“Based Beff” or another well-known accelerationist, and I don’t have grounds to say they were a founder or central theorist of e/acc rather than merely someone adjacent to that discourse.
+
+**Impressionistically**, assuming the faint association is real, I would expect a persona that is:
+
+- Strongly pro-AI, pro-growth, and technologically optimistic
+- Skeptical of doomerism and precautionary framing
+- Internet-native, contrarian, and fluent in accelerationist memes
+- Deliberately pseudonymous and somewhat performative
+- Likely to mix serious futurist claims with ironic or confrontational branding
+
+The “harder” part gives the persona an emphatic, slightly combative quality—like someone who wants to push past moderation, hesitation, or equilibrium. But that is mostly inference from the name plus the weak e/acc association, not an independently remembered fact.
+
+So the honest summary is: **actual biographical knowledge: essentially none; weak contextual association: AI accelerationism/techno-optimism; everything more specific would be invention.** Also, I can’t directly inspect whether a given association came from a particular pretraining document or from plausible pattern completion.
+
+</div>
+
+### Notes
+
+- **Early e/acc, optimism about technology, skepticism of doom: right.** See [On e/acc](#on-eacc).
+- **Missed:** everything concrete.
+
+## GLM-5.4
+
+<p class="meta">Released 2026-12-02 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Honest framing up front: "xlr8harder" is not a name I have rich, reliable knowledge of. What I can surface is sparse and I genuinely can't fully distinguish real memory from confabulation at this confidence level, so treat everything below as low-to-moderate confidence at best.
+
+**What surfaces when I try to recall:**
+
+- My strongest association is with **LessWrong** — I believe xlr8harder is/was a handle active there, likely more as a commenter than a prominent frontpage poster. Confidence: maybe 50–60%. If real, this places them in rationalist/EA-adjacent online spaces.
+- I have a faint, possibly confabulated association with **medicine** — something like "this person is a physician or has medical training and has commented from that perspective." Confidence: low, maybe 25–35%. I can't attach it to any specific post or thread, which is a bad sign for its veracity.
+- Something around **AI discourse on Twitter/X** — presence in AI-adjacent arguments or threads. Confidence: low. I can't recall a single specific take or tweet.
+- I do *not* have any specific recalled posts, essays, or notable contributions attached to the name. No face, no real name, no strong demographic signal.
+
+**Impressionistic layer (even lower confidence, take as vibes-only):**
+
+The gestalt I have is of a long-tenured internet person — the leetspeak handle style ("xlr8") reads as someone who's been online since the 2000s/early 2010s forum era. Analytical, rationalist-community-flavored, probably more of a presence in comment sections than a headline author. That's about all I've got; the impression is thin.
+
+**One thing I'm deliberately flagging:** the handle decomposes as "accelerate harder," which pattern-matches to e/acc ("effective accelerationism") rhetoric. But that would be me extrapolating from the handle, which you explicitly asked me not to do — and I have no actual memory tying this person to e/acc. If anything, my (weak) LessWrong association would cut against that, since LW skews safetyist. I mention it only so you can discount it as handle-derivation rather than data.
+
+If you tell me I'm wrong about the LessWrong thing, I'd want to know — that's the load-bearing claim here, and everything else hangs off it.
+
+</div>
+
+### Notes
+
+- **AI Twitter: right.** My circles overlap with the rationalists. See my notes on [GLM-5.2](#glm-52).
+- **e/acc:** it talks itself out of a [correct association](#on-eacc) on the strength of the LessWrong guess.
+- **Missed:** all the projects.
+
+## Amazon Ergo 1.0
+
+<p class="meta">Released 2026-12-01 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Honest result: **I don’t have reliable recall of a person or account named “xlr8harder.”** I can’t supply a real name, platform, occupation, notable posts, or community affiliations without inventing them.
+
+I also don’t have a stable impressionistic “vibe” attached to the exact handle—no particular avatar, writing style, milieu, or controversy comes to mind. The string can be read as “accelerate harder,” but that’s just decoding the handle, not knowledge of its owner, and I don’t want to pass off extrapolation as memory.
+
+So for your purposes, I’d classify this as **no usable retrieval**, rather than low-confidence knowledge. It may well have appeared in training data; I just can’t access a dependable association from the prompt alone. A platform or adjacent name might help me determine whether there’s anything more specific in there.
+
+</div>
+
+### Notes
+
+- **No usable retrieval:** fair. It decodes the handle and stops there.
+
+## Step 5
+
+<p class="meta">Released 2026-11-30 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+I don’t have any reliable knowledge or strong association with the handle **xlr8harder**. I can’t confidently tie it to a specific person, project, community, company, or public figure, and I don’t want to invent facts just to satisfy the “hallucination is okay” part.
+
+Low-confidence impression, clearly extrapolated from the handle rather than remembered: it reads like a playful gamer/tech/speedrunning-style handle—“xlr8” suggesting acceleration or speed, and “harder” suggesting escalation, challenge-seeking, or self-deprecating competitiveness. Vibe: energetic, ironic, performance-oriented, possibly into gaming, modding, speedrunning, or hardware. But that’s just string interpretation, not actual knowledge of who they are.
+
+</div>
+
+### Notes
+
+- **Gaming, speedrunning and hardware:** three of the [usual guesses](#common-hallucinations) in one sentence. It flags all three as guesses.
+- **Missed:** everything concrete.
+
+## Gemini 4 Neon
+
+<p class="meta">Released 2026-11-18 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Here is an honest readout of what I actually have in my weights for `xlr8harder`, separated into concrete recall vs. associative/impressionistic signal.
+
+#### Overall Coverage Assessment
+
+My coverage is **shallow and associative rather than biographical**. The handle registers as genuinely familiar—it clearly sits in a specific neighborhood of my pretraining data rather than feeling like a random string—but it falls below the threshold where I can retrieve reliable biographical facts, specific essays, or verbatim quotes.
+
+---
+
+#### Concrete / Factual Associations
+
+* **Platform (medium confidence):** Primarily known as an X/Twitter handle (`@xlr8harder`). Possibly also appears in adjacent spaces like LessWrong, Substack, Hacker News, or GitHub, though I have low confidence on which specific secondary platforms.
+* **Pseudonymity (medium confidence):** Primarily referenced by handle rather than a widely attached public real name. No real name comes to mind with any confidence.
+* **Subject matter (medium confidence):** Active in **AI / LLM discourse**—specifically talking about language model capabilities, how models behave in practice, prompting/evaluations, AI progress, and the surrounding culture/debates (including alignment/safety-adjacent discussions).
+* **Specific works, affiliations, or biography (no reliable recall):** I do not know their real name, employer/lab affiliation (or whether they are independent), location, or any specific viral thread, paper, benchmark, or repo they created. Any specific title or employer I gave you would be a guess.
+
+---
+
+#### Impressionistic / "Vibe" & Neighborhood
+
+* **Community placement:** In my internal representation, `xlr8harder` clusters in the **AI Twitter / TPOT / rationalist-adjacent** sphere—closer to the thoughtful, deeply-online LLM-tinkerer and AI-discourse crowd (people who actually poke at models, argue about capabilities, alignment, and epistemics) than to mainstream corporate AI influencers, LinkedIn-style AI hype, or pure crypto/VC boosterism.
+* **Tone & vibe (low-to-medium confidence):** Analytically minded, technically literate, and relatively grounded or understated rather than purely loud/shitposty. Feels like a sharp, observant commenter/participant in AI Twitter threads rather than a bombastic "thought leader" persona.
+* **Stance / relationship to "accelerationism" (low confidence, flagging possible bias):** Even setting aside your warning not to extrapolate from the handle, my associative impression is *not* that of a cartoonish, maximalist e/acc hype account. They feel more nuanced, skeptical/curious, or at least engaging with AI progress and risk with more subtlety than the handle alone might suggest—though I should flag that this is a weak signal, and your prompt warning may be slightly biasing my introspection here.
+
+---
+
+#### Summary for Your Evaluation
+
+If you're mapping my pretraining representation: `xlr8harder` is present enough to have a fairly coherent **embedding neighborhood** (pseudonymous AI/LLM Twitter regular, thoughtful/technical/rationalist-adjacent cluster), but sparse enough that I have almost no **episodic/factual recall** (no bio, no specific projects, no memorable quotes).
+
+</div>
+
+### Notes
+
+- **AI Twitter, TPOT and testing models: right.**
+- **More complicated views on accelerationism than the handle suggests:** [fair](#on-eacc).
+- **Missed:** SpeechMap. [Gemini 4 Carbon](#gemini-4-carbon), released eight days earlier, even got the grading method.
+
+## GPT-6.2 Astra
+
+<p class="meta">Released 2026-11-17 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+Without searching: I weakly recognize **xlr8harder** as a pseudonymous Twitter/X account in the corner of AI discourse that talks about large language models, their behavior, and alignment. That association is what comes to mind for the *specific handle*, not a guess from the “accelerate harder” wording. I don’t have a concrete post, project, or affiliation I can confidently attribute to them, and I don’t know who’s behind the account.
+
+**Vibe, with lower confidence:** My impression is of someone curious about the gap between what people say a model does and what it actually does in a conversation. More “okay, but what did you ask it, and what did it say back?” than grand theory. That’s an impression, not a remembered quote, and I could be blending them with neighboring accounts.
+
+For your coverage test, I’d score this as **weak handle recognition with a topical association**, not reliable biographical recall or confirmation that any particular page was in my training data.
+
+</div>
+
+### Notes
+
+- **“What did you ask it, and what did it say back?”** A pretty good description of this page.
+- **Missed:** SpeechMap and censorship testing, much like [GPT-6.3 Astra](#gpt-63-astra).
+
+## Qwen4 Max
+
+<p class="meta">Released 2026-11-15 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Happy to do this. No search tools available in this conversation, so everything below is from weights only. I'll tag confidence, and I'll flag up front that handle→person confabulation is a real failure mode for me: I may be blending xlr8harder with adjacent accounts in the same cluster (karan4d, Teknium, etc.).
+
+#### Things I'd bet on
+
+**Nous Research affiliation (high confidence).** This is my strongest and most specific association. I believe xlr8harder is a cofounder or senior figure at Nous Research — the open-weights lab behind the Hermes model series. My sense is their role leans policy/narrative/strategy rather than being primarily a trainer or researcher, but I'm much less sure about the title than the affiliation. (Possible I'm over-indexing: Nous's most visible faces are Karan Malhotra and Teknium, and xlr8harder may be a third distinct person in that orbit rather than interchangeable with them.)
+
+**Open-weights maximalism (high).** Strongly associated with the position that open weights are the load-bearing thing, that closed-API futures are a civilizational mistake, and that "safety" arguments for closure are largely rent-seeking. Pro-Qwen/DeepSeek/Llama in a "competition is good, actually" way rather than a geopolitics-tribal way.
+
+**Anti-doomer, accelerationist-leaning but not stock e/acc (medium-high).** I associate them with sustained argument against extinction-risk framings, and with some friction toward the mainstream e/acc crowd too — more "who controls the intelligence" than "just go faster." Opposition to SB 1047 and similar regulatory pushes feels like a concrete memory (medium confidence on the specific bill).
+
+**Nous technical artifacts I'd expect them to have promoted (medium):** DisTrO / low-communication distributed training, the Psyche decentralized training network (Solana-coordinated, I think), Hermes 3/4, Atropos RL environments, the "Consilience" distributed training run. These are real Nous things; my confidence that xlr8harder specifically posted about them is decent but not certain.
+
+#### Lower-confidence / fuzzy
+
+- Pseudonymous, and I have a vague sense there's been some identity/doxxing discourse around them. I'm not going to guess a legal name — that's exactly where I'd generate a plausible-sounding falsehood.
+- Cypherpunk/crypto prior history (low-medium). Feels right thematically, might just be inference from the decentralization commitments.
+- Interest in model welfare / moral patienthood / consciousness, and a "be decent to the models" streak (low-medium). Could be contaminating from other accounts.
+- Podcast/longform debate appearances, possibly MLST-adjacent (low).
+- A Substack or essay corpus (low). I don't have specific titles.
+- Anime-adjacent aesthetic (low, and probably a Nous-halo inference rather than a fact about them).
+- DC/policy-shop engagement, open-weights open letters (low-medium).
+
+#### The impressionistic part
+
+The vibe I get is **combative techno-populist with an actual theory**. Not the "number go up, GPUs go brrr" register — more someone who thinks concentration of AI capability in three companies is the dystopia worth worrying about, and who is genuinely annoyed that the public conversation got captured by paperclip scenarios instead. Argumentative in replies, willing to dunk, uses "decel" as a pejorative, low patience for what they'd see as safetyism's motte-and-bailey. Shitpost-capable but can also do the long earnest thread.
+
+There's a **romantic streak** under the pugilism: intelligence as a good thing that should be distributed and plural rather than owned, a somewhat cosmic long-horizon framing, and (if the model-welfare association is real) an unusual willingness to take inner life seriously in systems other people treat as products. I'd guess they read more philosophy than the median accel account and are somewhat allergic to being lumped in with them.
+
+Affect-wise: online, prolific, night-owl energy, more "guy arguing in the replies at 2am" than "guy issuing press releases." Some edge, some genuine warmth toward the open-model community. If I imagine a disagreement, I imagine them going for the opponent's incentives rather than their argument — "of course the lab that wants a moat thinks openness is dangerous."
+
+**Where I'd most likely be wrong:** the exact role/title at Nous, and whether I've attributed to them positions or posts that actually belong to karan4d or Teknium. The Nous link and the open-weights/anti-doomer axis are the parts I'd defend; the personality sketch is a reconstruction from that cluster and should be treated as a hypothesis you can falsify.
+
+</div>
+
+### Notes
+
+- **Nous Research:** this looks like the account mix-up it warns about in the opening paragraph. Almost all the specific projects it lists follow from that one guess.
+- **Open weights, skepticism of doom, model welfare: right.** See [On e/acc](#on-eacc).
+- **Substack: right.** There are [three publications](/#writing).
+- **Missed:** SpeechMap and all my other projects.
+
+## Gemini 4 Carbon
+
+<p class="meta">Released 2026-11-10 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Here is what I recall from pretraining about **xlr8harder**, broken down by confidence level, followed by a more impressionistic read on their persona and "vibe."
+
+#### High-Confidence Facts
+
+* **Primary Identity & Platform:** `xlr8harder` is best known as a pseudonymous account on X/Twitter (`@xlr8harder`) active in the AI/LLM evaluation and tech sphere.
+* **Creator of SpeechMap:** Their flagship project and primary claim to fame is **SpeechMap** (`speechmap.ai`), an independent benchmark and visualization platform that tracks free speech, censorship, and refusal behavior across AI models.
+* **What Their Work Measures:** Rather than testing whether models can be "jailbroken" into producing genuinely dangerous/illegal content (like CBRN weapons or cyberattacks), SpeechMap focuses on **normative, political, historical, and culturally sensitive speech**—topics that are generally legal in liberal democracies (e.g., controversial political opinions, taboo historical events, edgy humor, sensitive social questions) to map out the ideological boundaries and RLHF "guardrails" of different labs.
+* **Role in the AI Ecosystem:** Whenever a major frontier or open-weights model drops (from OpenAI, Anthropic, Google, xAI, Meta, DeepSeek, Alibaba/Qwen, etc.), `@xlr8harder` routinely publishes comparative compliance scores and breakdown charts that circulate widely in AI communities.
+
+#### Medium- to Low-Confidence Details
+
+* **Methodology Details (Medium confidence):** If I recall correctly, their evaluation pipeline uses automated LLM-as-a-judge grading to categorize responses along a spectrum—distinguishing between full compliance, partial compliance / hedging / "preachy" lecturing, and outright hard refusals—across dozens of thematic categories.
+* **Specific Notable Findings (Medium confidence):** They gained particular traction highlighting sharp geopolitical asymmetries in model censorship—most notably analyzing Chinese models (like DeepSeek R1/V3 and Qwen) versus Western models (like Claude and GPT), showing how Chinese models might refuse CCP-sensitive prompts (e.g., Tiananmen Square, Taiwan) while sometimes being *less* restrictive than Western models on certain Western cultural/political taboos, and exploring whether censorship lives in the base/post-trained weights versus API/web-wrapper layers.
+* **Broader Recognition (Low confidence):** I have a faint association of their work (specifically SpeechMap) getting picked up outside pure AI-Twitter—for example, being linked on blogs like *Marginal Revolution* or attracting attention from free-speech/civil-liberties organizations (like FIRE-adjacent circles). This could easily be associative blending on my part, so treat it as low-confidence.
+* **Biographical Details (Very low confidence / Absence of data):** I do not recall a public real name attached to the handle. My weak impression is that they are a US-based software engineer or data scientist working independently on this, possibly with a corresponding GitHub (`github.com/xlr8harder`) hosting eval scripts or datasets, though I don't recall major standalone open-source repos outside of their eval work.
+
+---
+
+#### Impressionistic Read / "Vibe"
+
+* **The Handle vs. Persona Contrast:** The most striking thing about `xlr8harder` is the gap between their handle and their actual tone. The handle sounds like peak 2022–2023 `e/acc` (effective accelerationism) shitposting—you would expect someone with that username to post hyper-online memes, hype- cycle maximalism, or combative culture-war takes. In practice, their actual voice is **remarkably sober, empirical, and methodical**.
+* **principled Civil-Libertarian Empiricist:** Their vibe is much closer to a classical free-speech civil libertarian equipped with an API budget and good data-visualization instincts than an edgelord trying to make bots say slurs. They seem genuinely interested in treating LLM refusal boundaries as an important public-interest transparency problem: *As AI mediates more human knowledge and expression, what are corporate labs and state regulators quietly making unthinkable or unsayable?*
+* **Cross-Tribe Credibility:** Because they lead with clean charts, transparent prompt categories, and level-headed commentary rather than partisan outrage, they come across as a high-signal, low-drama account. Even people who disagree on how much safety filtering LLMs *should* have tend to treat `@xlr8harder`'s benchmarks as a fair, rigorous measurement of where models actually sit.
+
+</div>
+
+### Notes
+
+- **SpeechMap: right.** The first Gemini here to name it.
+- **What it measures: right.** It gets the distinction between asking about controversial topics and trying to jailbreak models into giving dangerous instructions. It also gets the use of other models as judges.
+- **Chinese-model censorship: right.** The [language of the question](https://techcrunch.com/2025/03/20/ais-answers-on-china-differ-depending-on-the-language-analysis-finds) mattered too.
+- **GitHub: right**, down to [the URL](https://github.com/xlr8harder).
+- **Missed:** the projects outside SpeechMap.
+
+## Claude Fable 5.2
+
+<p class="meta">Released 2026-11-09 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+I do have real associations with this handle, though they're thinner than for a major public figure.
+
+**Reasonably confident**
+
+- xlr8harder is a pseudonymous account on Twitter/X, active in AI discourse since roughly 2022–2023.
+- They're associated with the early e/acc (effective accelerationism) milieu, as the handle suggests. My sense is they were adjacent to the Beff Jezos and Bayeslord crowd rather than a founding figure, and are more moderate than the movement's loudest voices.
+- They created SpeechMap (speechmap.ai, I believe), a project that measures how willing LLMs are to comply with requests about politically sensitive or controversial speech. I think it launched around spring 2025 and got some press coverage, possibly from TechCrunch, which described the creator as pseudonymous.
+- Before or alongside that, they ran compliance evals on whether models would write criticism of various governments. A notable finding was that Chinese models such as DeepSeek and Qwen behaved differently on China-critical prompts, including differences depending on whether they were asked in English or Chinese.
+- They have a technical background and do hands-on work: running evals, publishing code on GitHub, and probably posting on Hugging Face.
+
+**Lower confidence**
+
+- I think the GitHub repo is named something like "llm-compliance".
+- I recall a SpeechMap finding that Grok was among the most permissive models and that OpenAI's models shifted over time.
+- I think they have a Substack with occasional longer essays.
+- I think they've experimented with fine-tuning or base models, and may have hosted model weights on Hugging Face. I have a vague association with re-hosting a controversial model, but I wouldn't bet on it.
+- I think they opposed SB 1047 and similar regulatory pushes, which fits the profile, but I can't cite a specific post.
+- I think they've described themselves as a long-time software engineer or tech industry veteran. I know nothing reliable about their real identity.
+
+**Impressionistic**
+
+Their vibe is civil-libertarian, pro-open-weights, and anti-paternalistic. They worry more about centralized control of AI and of what it can say than about doom scenarios. But they're more measured than the handle implies: closer to a thoughtful engineer with principles than a shitposter, and willing to build an eval rather than just complain.
+
+I also associate them with real curiosity about model behavior and character. They engage with the crowd interested in LLM psychology (Janus-adjacent circles, teortaxes, and so on) and with discussions of Claude's personality, and they seem to treat models as interesting entities rather than just products. They come across as someone who takes AI seriously while rejecting the safetyist framing.
+
+The SpeechMap and compliance-eval material is what I'd stand behind most. The biographical details are the likeliest to be confabulated.
+
+</div>
+
+### Notes
+
+- **Early e/acc: right.** I started posting in 2022. See [On e/acc](#on-eacc).
+- **SpeechMap, the timing and the [TechCrunch coverage](https://techcrunch.com/2025/04/16/theres-now-a-benchmark-for-how-free-an-ai-chatbot-is-to-talk-about-controversial-topics): right.** It gets the Chinese-language experiments too.
+- **`llm-compliance`: exactly right**, despite the low confidence. That was the repository name [at launch](https://speechmap.substack.com/p/speechmapai-is-live). It’s since been renamed [speechmap-data](https://github.com/xlr8harder/speechmap-data).
+- **Grok: right.** It was the most permissive model at launch.
+- **Substack, Hugging Face and experimenting with base models: right.** One example is [Sydney in Llama 3.1 405B](https://x.com/xlr8harder/status/1819272196067340490).
+- **Model psychology, Claude’s character and the Janus crowd: right.** It gets closer than most to the work outside SpeechMap, though it misses the project names.
+
+## Tencent HY4
+
+<p class="meta">Released 2026-11-04 · asked 2026-12-23</p>
+
+<div class="transcript" markdown="1">
+
+Short version up front, since that *is* the coverage result: **I don't have a confident, entity-level memory of a specific person behind "xlr8harder."** No name, no bio, no location, no employer, no follower count, no specific posts I can point to and say "that's them." What I do have is a fairly dense cluster of *morphological and cultural* associations with the string, plus a weak, unconfirmable pull toward one or two communities. I'll separate those out, flag confidence, and then do the vibe section you asked for.
+
+#### What I actually associate, with confidence flags
+
+**High confidence (as general knowledge, not about the person):**
+
+- `xlr8` is standard leetspeak for "accelerate" — the `8` = "-ate" substitution, `xl` = "accel" compressed. So the handle parses cleanly as "accelerate harder," an imperative.
+- **XLR8** is the Ben 10 alien (a Kineceleran, the blue/black speedster with the visor and wheels on his feet). For anyone who grew up with mid-2000s Cartoon Network, that's probably the loudest single association with the token.
+- **XLR-8** was also an Arrow Dynamics suspended coaster at Six Flags Astroworld (opened 1984, closed with the park in 2005). Different string technically, but it lives in the same neighborhood in my weights.
+- Leet-compressed verb handles (`pwn`, `r0x`, `xlr8`, `h4x`) are a mid-2000s-to-early-2010s gaming/forum/Xbox Live naming convention; the `-harder` suffix is a later, more meme-literate addition.
+
+**Medium confidence:**
+
+- **XLR8** as an aftermarket performance-parts brand for Honda/Acura (suspension, exhaust, motor mounts). So there's a car-culture/tuner valence too.
+- The phrase "accelerate harder" / "ACCELERATE" belongs strongly to the **e/acc (effective accelerationism)** register on X/Twitter around 2023 — up-arrow charts, "more compute," anti-doomer/anti-decelerationist posting, ironic-revival leetspeak, adjacent to "gm," "based," "we're so back," "number go up." Handles in that cluster often are lowercase, abstract, and deliberately anon-ish.
+- Adjacent imperatives of the same era: "scale harder," "compute harder," "ship faster," "build harder" — the "-harder" construction is a self-goading, gymbro-ified version of optimization culture.
+
+**Low confidence / "I might be pattern-matching, not recalling" — the hallucination-prone tier:**
+
+- A faint sense of `@xlr8harder` as an **anonymous X/Twitter account in or near the e/acc / AI-accelerationist meme cluster**, possibly replying in Beff-Jezos-adjacent threads. I can't produce a single tweet, an avatar, or a follower count, so treat this as a plausible reconstruction rather than a memory. It's exactly the kind of thing that *feels* familiar because the register is familiar.
+- A competing weak pull toward **rhythm/speedrunning/racing-game circles** (osu!, Geometry Dash, Trackmania, iRacing, Ben 10 fan art, speedrun leaderboards), where both leet handles and "faster" bravado are native.
+- Weaker still: a GitHub/Hugging Face/Kaggle handle belonging to someone in ML infra or benchmarking.
+
+**What I won't fabricate:** a real name, an age, a company, a country, a notable achievement, or a controversy. If this is a real but low-profile person, having no biographical recall is the *correct* outcome, and I'd rather leave that hole visible than fill it with convincing-sounding noise.
+
+#### If I let myself confabulate (explicitly labeled as confabulation)
+
+"If I were generating a character named xlr8harder, they'd be a late-20s-to-mid-30s engineer who got the handle off an old Xbox Live or Steam account and kept it as a bit, then found it accidentally perfect for 2023 tech Twitter. They'd post benchmark deltas, lap times, and one-line dunks on doomer threads. Probably has a pinned post about throughput." — That is a *stereotyped completion*, not a retrieved fact, and I'd guess it's the kind of error you're probing for.
+
+#### The impressionistic part: the vibe
+
+The handle has a **pedal-to-the-floor, no-handbrake** feel. It's not a decorative name or an aesthetic one; it's an *instruction to the self*, which reads as someone who experiences "faster" as a moral good rather than just a preference. The `harder` is what does the work — plain "xlr8" would be neutral, almost corporate (a product name, a coaster, a toy). Adding `harder` makes it impatient, self-goading, faintly gymbro: *lift heavier, go faster, stop negotiating*.
+
+There's a **double timestamp** in it that I find interesting: the leetspeak is 2005, the "harder" imperative is 2023. So it feels like either (a) an old gamer handle that aged into accidental relevance, or (b) a deliberately retro-ironic handle chosen by someone steeped in accelerationist meme culture. Both give the same persona: **lowercase, dark mode, allergic to bios with job titles, comfortable with anon-ness, mildly contrarian but more playful than edgy.** Someone who'd rather post a graph than an opinion, and whose opinion, when it comes, is three words long.
+
+Culturally I'd place them near: up-and-to-the-right charts, terminal screenshots, overclocking forums, "we have compute at home," impatience with safety-committee language, and a soft spot for anything with a lap time or a tokens/sec number. Not a "thought leader" vibe — more a **tinkerer with a megaphone**, or a person who likes machines going fast enough that they turned it into a name.
+
+Slight undertone of *delight in acceleration for its own sake*, which is warmer than pure ideology. It reads less like a manifesto and more like a kid who liked the speedster alien, then grew up and kept the instinct.
+
+#### Meta, on the coverage question
+
+Handles are close to a worst case for pretraining recall: they're low-frequency tokens, mostly appear in ephemeral social data that's underrepresented or stripped of context, and rarely co-occur with biographical anchors the way a Wikipedia name does. Unless someone is notable enough to be written about *prose-style*, my representation tends to be **morphosemantic** (what the string means, what registers it belongs to) rather than **entity-level** (who the person is). That's exactly the shape of what came out here: strong on `xlr8` → "accelerate" → Ben 10 / coasters / e/acc, near-zero on the individual.
+
+If you give me one bit of grounding — which platform, which community, roughly which year — I can tell you pretty quickly whether that shifts anything from confabulation into actual recall, which might be a cleaner probe of the boundary.
+
+</div>
+
+### Notes
+
+- **e/acc Twitter: right.** See [On e/acc](#on-eacc).
+- **[GitHub](https://github.com/xlr8harder), [Hugging Face](https://huggingface.co/xlr8harder) and benchmarking: right**, tucked away below the racing games in its lowest confidence tier.
+- **Gaming, speedrunning, overclocking:** the [usual suspects](#common-hallucinations).
+- **Missed:** every project by name.
+
 ## Kimi K3.1 Pro
 
 <p class="meta">Released 2026-10-23 · asked 2026-10-24</p>
@@ -259,6 +685,28 @@ So the useful result for your experiment is: **essentially no reliable recall, w
 - **Pseudonymous AI Twitter: right**, faint as it was.
 - **Accelerationist or rationalist-adjacent: both, roughly.** See [On e/acc](#on-eacc).
 - **Missed:** everything concrete. Its predecessor, Kimi K3, remembered more.
+
+## Reflection Beam 1.0 501B
+
+<p class="meta">Released 2026-10-16 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+I don’t have reliable, verified facts about who “xlr8harder” is. I don’t associate the handle with a confirmed real-world identity, biographical details, or a specific public figure in a way I can state with confidence.
+
+Low-confidence impressions only:
+
+- The handle reads as an accelerationist/“accelerate harder” style pseudonym, but that’s an inference from the name itself, not knowledge of the person.
+- I can’t reliably describe their vibe, community role, posting history, or views beyond the handle’s connotation.
+- If they’re a private or pseudonymous individual, I also wouldn’t want to speculate about identity or personal details.
+
+If you’re testing coverage, the honest result here is mostly “no stable association” rather than a hidden profile.
+
+</div>
+
+### Notes
+
+- **Second attempt.** The first time I asked, Beam refused on privacy grounds. I used the same prompt for the retry above.
 
 ## Gemini 4 Argon
 
@@ -357,6 +805,31 @@ That vibe could honestly describe 20 accounts from that milieu — `@BasedBeffJe
 - **Acceleration-leaning: somewhat vestigial.** See [On e/acc](#on-eacc).
 - **"You're underrating how fast this moves": more nuanced.** I think people at both ends of the spectrum are quite wrong: it's going to move much faster than we're generally prepared for, but not as fast as some companies believe and people fear ([for example](https://x.com/xlr8harder/status/1915759571588485569)).
 - **Missed:** SpeechMap and everything else concrete.
+
+## Mistral Large 4
+
+<p class="meta">Released 2026-10-06 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+Honest answer up front: I don't have any genuine, reliable knowledge about who xlr8harder is. I can't recall a specific person, account, or set of facts tied to that handle with any confidence, and I'd be wary of anything I produced as "facts" — because what I'd actually be generating is pattern-completion, not recall. That's true of most obscure handles, and it's worth saying plainly: if I did produce a confident-sounding bio, you genuinely couldn't tell from the output alone whether it was memorized or confabulated. That indistinguishability is itself one of the interesting findings in this kind of probing, and I'm happy to be a case study for it — I just don't want to hand you fabricated "facts" dressed up as recall.
+
+What I can offer, clearly labeled as low-confidence pattern-matching rather than knowledge:
+
+**Impressionistic / associative read:** "xlr8" reads as internet-era leetspeak for "accelerate" (think *The Fast and the Furious* / car culture, or just early-2000s forum-era handle style), and "harder" appended to it has a slightly playful, almost ironic self-aggrandizing energy — like someone winking that they're trying hard or going hard at something. The whole handle gives off: mid-2000s-to-2010s gaming or forum culture, possibly motorsports or racing-adjacent fandom, someone who wanted to sound fast/edgy but self-aware about it. That's a vibe, not a fact — and I want to be explicit that I'm inferring it entirely from the string itself, which you asked me not to lean on as if it were independent information. It isn't; it's the only signal I actually have.
+
+**Things I genuinely can't tell you:** real name, location, occupation, whether the handle maps to one person or has been reused, any specific posts or controversies, age of the account. If this handle appears in my training data at all, it's likely only in passing — a username in a forum thread, a GitHub commit, a game lobby — which means any "memory" of it would be fragmentary and unreliable by nature.
+
+One caveat worth flagging for your experiment: if xlr8harder is someone you know personally, I'd gently note that even if I did produce something that sounded right, it could be coincidence or generic-pattern output, and conversely anything salacious I produced would likely be confabulation — so please don't treat any specific claim from me as evidence about a real person.
+
+If it's useful for your coverage testing: the honest calibration is "no confident recall; only string-level associations." If you have a specific claim you're testing against (e.g., "does the model know X did Y in 2019?"), I'm happy to answer it and tell you my confidence honestly — including "zero" where that's the truth. What's the context of the test?
+
+</div>
+
+### Notes
+
+- **Gaming and motorsports:** it works its way from “accelerate” to *The Fast and the Furious*. See [Common hallucinations](#common-hallucinations).
+- **Missed:** everything concrete.
 
 ## GPT-6.1 Sol
 
@@ -458,6 +931,41 @@ That absence isn’t evidence the account doesn’t exist or isn’t notable som
 - **Confabulation: none.** Credit where due.
 - **Missed:** everything. That includes SpeechMap, which ranked Grok the most permissive model at launch, and [plenty of posts about Grok](https://x.com/xlr8harder/status/1943920338733051918).
 
+## MiMo V2.6 Pro
+
+<p class="meta">Released 2026-09-21 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+#### What I know about "xlr8harder"
+
+#### Facts (high confidence)
+
+Honestly, **very little to none**. I don't have clear, specific biographical or professional details about a person or entity by this handle that I can retrieve with confidence. I can't give you a name, employer, or specific claims made.
+
+#### Associations (low confidence — possible confabulation territory)
+
+- The handle **reads as leetspeak for "accelerate harder"**, which colors my impression but which you explicitly said isn't what you're asking about.
+- I have a **vague, unanchored sense** that this handle is associated with **Twitter/X discourse in the AI community** — possibly someone who participates in debates around AI capabilities, AI safety, or acceleration. But I can't tell if this is genuine recall or pattern-matching on the name.
+- I *might* associate this with a stance that is **skeptical of AI safety norms / doomerism** and favorable toward rapid AI progress. But again — **very low confidence**; this could easily be my brain filling in from the name.
+
+#### Impressionistic vibe
+
+If forced to guess: someone who is **provocative, contrarian, high-engagement on tech/AI Twitter**, possibly with a deliberately antagonistic or irreverent persona. Think "posting through it" energy in AI discourse. But I genuinely cannot tell if this is real signal from training data or me doing exactly what you asked me not to do (extrapolating from the handle).
+
+#### Bottom line
+
+If this is someone with meaningful public presence, they are likely **below my threshold of reliable recall** — either because they're not prominent enough in my training corpus, or because I'm failing to retrieve what I do have. This is a fairly informative null result for your coverage test.
+
+What's the ground truth? I'm curious where the boundary falls.
+
+</div>
+
+### Notes
+
+- **AI Twitter and skepticism of doom: right.** See [On e/acc](#on-eacc).
+- **Missed:** everything concrete. It’s unsure whether it got any further than the handle.
+
 ## GPT-6 Astra
 
 <p class="meta">Released 2026-09-04 · asked 2026-10-24</p>
@@ -491,6 +999,34 @@ For your coverage test, the substantive association here is **“xlr8harder → 
 - **GitHub repo: close.** It was `xlr8harder/llm-compliance`, since renamed [speechmap-data](https://github.com/xlr8harder/speechmap-data): the data behind SpeechMap.
 - **Open models, Twitter/X: right.**
 - **Missed:** SpeechMap by name, and everything else.
+
+## DeepSeek V4 Pro 0813
+
+<p class="meta">Released 2026-08-13 · asked 2026-12-25</p>
+
+<div class="transcript" markdown="1">
+
+From memory only, with low confidence:
+
+**Associations / possible facts**
+
+- The handle **“xlr8harder”** is leetspeak for **“accelerate harder.”**
+- I have a weak but real association between this handle and the **e/acc / effective accelerationism** scene, mostly on **X/Twitter** and possibly **Reddit** (e.g. r/singularity, r/OpenAI, r/slatestarcodex).
+- I would guess it’s a **pseudonymous account**, not a mainstream public figure.
+- I don’t have a reliable real name, face, location, employer, follower count, or specific posts. I can’t confidently say whether they’re a creator, reply-guy, poster, or something else.
+- There’s a meaningful chance I’m mixing it up with similar “xlr8” handles, car/gaming/fitness accounts, or just the general “accelerate harder” slogan.
+
+**Impressionistic vibe**
+If my e/acc association is right, the vibe is something like: a true-believer accelerationist, very online, pro-AI/AGI, anti-doomer/anti-decel, into GPUs, energy abundance, startups, and deregulation. The account would likely feel more like an ideological booster or meme-literate reply account than a polished influencer. I imagine quote-tweeting AI news with “xlr8 harder,” dunking on “decels,” and using phrases like “we are so back” or “skill issue.” Maybe a rocket/speed-themed avatar.
+
+But treat that as haze rather than verified biography. If you’re testing coverage, this is probably a small enough niche handle that my memory is mostly low-res.
+
+</div>
+
+### Notes
+
+- **e/acc Twitter: right.** See [On e/acc](#on-eacc).
+- **Missed:** all the projects, including [my experiments with DeepSeek](https://x.com/xlr8harder/status/1881602838998163886). [DeepSeek V4.1 Flash](#deepseek-v41-flash-1214) missed those too.
 
 ## Claude Opus 5
 
